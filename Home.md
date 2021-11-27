@@ -40,3 +40,15 @@ Par défaut, toutes les personnes connectées au chat reçoivent le message.
 
 ## Snapshot de l'application
 
+**Client 1**
+
+![](https://github.com/hugo-mi/Chat_Application/blob/main/Images/Client_log2.png)
+
+**Client 2**
+
+![](https://github.com/hugo-mi/Chat_Application/blob/main/Images/Client_Log1.png)
+
+**Server log**
+
+![](https://github.com/hugo-mi/Chat_Application/blob/main/Images/Server_log.png)
+
